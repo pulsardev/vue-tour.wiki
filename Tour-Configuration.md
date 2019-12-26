@@ -4,10 +4,9 @@ Your custom configuration object doesn't need to (re)declare every values, you o
 
 This prop currently support the following properties:
 
-| Option | Default value | Description |
+| Option | Default | Description |
 |---|---|---|
 | useKeyboardNavigation | true | If set to true you may use the ←, → and ESC keys to navigate through your tour. |
-|---|---|---|
 | startTimeout | 0 | Defines the timeout before which the tour starts. |
 
 You can also customize the labels of the tour's buttons.
