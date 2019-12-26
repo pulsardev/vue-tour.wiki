@@ -1,4 +1,4 @@
-[^1] Vue Tour makes an extensive usage of Vue.js slot functionnality to allow you to customize nearly every aspects of the steps of your tour. The simplest way of inserting a tour in your page is by just using a v-tour component.
+Vue Tour makes an extensive usage of Vue.js slot functionnality to allow you to customize nearly every aspects of the steps of your tour. The simplest way of inserting a tour in your page is by just using a v-tour component.
 
 ```html
 <v-tour name="myTour" :steps="steps"></v-tour>
@@ -35,5 +35,3 @@ This component contains a default slot that wraps a v-for loop over the steps pa
 ```
 
 Here we changed only the actions slot of the third step (the count begins at 0). The slot in the v-tour component is scoped so that you can use its internal properties and methods.
-
-[^1]: This section is a work-in-progress.
