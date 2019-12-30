@@ -44,12 +44,10 @@ If you are customizing the template, don't forget to pass the highlight property
 
 ## Customization
 
-By default the shadow is a solid thin box-shadow. If you want to have a full backdrop overlay over the entire viewport you can customize the `.v-tour__target--highlighted` class and set a very large box-shadow:
+By default the shadow is a solid thin box-shadow. If you want to have a full backdrop overlay over the entire viewport you can customize the `.v-tour__target--highlighted` class and set a very large box-shadow (99999px for example):
 
 ```css
 .v-tour__target--highlighted {
-  box-shadow: 0 0 0 4px rgba(0,0,0,.4);
-  pointer-events: auto;
-  z-index: 9999;
+  box-shadow: 0 0 0 99999px rgba(0,0,0,.4);
 }
 ```
