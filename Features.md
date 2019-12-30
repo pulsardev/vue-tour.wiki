@@ -1,6 +1,6 @@
 _Work in progress._
 
-# Highlight
+# Highlight (v1.2.x+)
 
 You can highlight the element showcased by the current step by setting the `highlight` option to true.
 
