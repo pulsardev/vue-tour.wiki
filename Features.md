@@ -1,6 +1,15 @@
 _Work in progress._
 
-# Highlight (v1.2.x+)
+## Debug (v1.3.x+)
+
+Vue Tour comes with debug option, allowing you to see logs from the plugin.
+By default, you won't be able to see debug logs such as: `[Vue Tour] Highlight is disabled for .v-step[id="b4820cfe"]`
+
+ ```html
+<v-tour name="myTour" :steps="steps" :callbacks="callbacks" :options="{ debug: true }">
+```
+
+## Highlight (v1.2.x+)
 
 You can highlight the element showcased by the current step by setting the `highlight` option to true.
 
