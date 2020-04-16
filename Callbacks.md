@@ -41,4 +41,5 @@ There are at the moment 4 callbacks available to you:
 | onStart | start the tour |
 | onPreviousStep | go to a previous step |
 | onNextStep | go to a next step |
-| onStop | stop the tour |
+| onSkip | skip the tour |
+| onFinish | end the tour |
