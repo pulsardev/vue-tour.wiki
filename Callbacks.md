@@ -34,7 +34,7 @@ methods: {
 }
 ```
 
-There are at the moment 4 callbacks available to you:
+There are at the moment 5 callbacks available to you:
 
 | Name | Called when you... |
 | --- | --- |
