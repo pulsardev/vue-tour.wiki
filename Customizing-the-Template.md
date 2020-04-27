@@ -4,7 +4,7 @@ Vue Tour makes an extensive usage of Vue.js slot functionnality to allow you to 
 <v-tour name="myTour" :steps="steps"></v-tour>
 ```
 
-This component contains a default slot that wraps a v-for loop over the steps passed as a prop. And the steps themselves contain two slots: a content slot and an actions slot. Then, if you want to override the DOM of the steps you can do it by overriding the slots like so:
+This component contains a default slot that wraps a v-for loop over the steps passed as a prop. And the steps themselves contain three slots: `header`, `content` and `actions`. Then, if you want to override the DOM of the steps you can do it by overriding the slots like so:
 
 ```html
 <v-tour name="myTour" :steps="steps">
