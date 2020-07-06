@@ -51,6 +51,20 @@ If you are customizing the template, don't forget to pass the highlight property
 >
 ```
 
+## Disable scroll between steps
+
+By default Vue Tour scrolls between each steps. You can override this behavior by adding `enableScrolling: false` to step params you don't want scroll enabled.
+
+```js
+{
+  target: '#v-step-0',
+  content: `Discover <strong>Vue Tour</strong>!`,
+  params: {
+    highlight: false
+  }
+}
+```
+
 ## Customization
 
 By default the shadow is a solid thin box-shadow. If you want to have a full backdrop overlay over the entire viewport you can customize the `.v-tour__target--highlighted` class and set a very large box-shadow (99999px for example):
