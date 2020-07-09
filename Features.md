@@ -60,7 +60,7 @@ By default Vue Tour scrolls between each steps. You can override this behavior b
   target: '#v-step-0',
   content: `Discover <strong>Vue Tour</strong>!`,
   params: {
-    highlight: false
+    enableScrolling: false
   }
 }
 ```
