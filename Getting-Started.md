@@ -70,3 +70,5 @@ Once this is done and your steps correctly target some DOM elements of your appl
 ```js
 this.$tours['myTour'].start()
 ```
+
+Note: as we query the DOM elements directly, it's important that the DOM is already initialized when you call the `start` method. Therefore, you should always start the tour in the `mounted` hook or afterwards (not in the `created` hook).
