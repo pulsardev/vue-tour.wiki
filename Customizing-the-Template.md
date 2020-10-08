@@ -22,7 +22,6 @@ This component contains a default slot that wraps a v-for loop over the steps pa
         :is-first="tour.isFirst"
         :is-last="tour.isLast"
         :labels="tour.labels"
-        :labels="tour.labels"
       >
         <template v-if="tour.currentStep === 2">
           <div slot="actions">
