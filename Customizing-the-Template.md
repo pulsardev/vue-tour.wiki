@@ -11,10 +11,9 @@ This component contains a default slot that wraps a v-for loop over the steps pa
   <template slot-scope="tour">
     <transition name="fade">
       <v-step
-        v-for="(step, index) of tour.steps"
-        :key="index"
-        v-if="tour.currentStep === index"
-        :step="step"
+        v-if="tour.steps[tour.currentStep]"
+        :key="tour.currentStep"
+        :step="tour.steps[tour.currentStep]"
         :previous-step="tour.previousStep"
         :next-step="tour.nextStep"
         :stop="tour.stop"
