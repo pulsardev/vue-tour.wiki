@@ -1,5 +1,26 @@
 _Work in progress._
 
+## `before()` UI step functions (v1.3.x+)
+
+If you need to do UI setup work before a step, there's a `before` function you may include in any/each of 
+your steps. This function will get invoked before the start/next/previous step is rendered. The function must return a promise. The function is invoked when `start`, `nextStep`, and `previousStep` are triggered. When the promise is rejected, it will not move to the next or previous step. If the promise is resolved then it will move in the direction specified.
+
+It's used when you need to change what's shown on the screen between steps. For example, you may want to hide
+one set of menus and open a screen or you want to perform an async operation. This is especially useful in single-page applications.
+
+```javascript
+steps: [
+  {
+    target: '#v-step-0',  // We're using document.querySelector() under the hood
+    content: `Discover <strong>Vue Tour</strong>!`,
+    before: type => new Promise((resolve, reject) => {
+      // Time-consuming UI/async operation here
+      resolve('foo')
+    })
+  }
+]
+```
+
 ## Debug (v1.3.x+)
 
 Vue Tour comes with debug option, allowing you to see logs from the plugin.
