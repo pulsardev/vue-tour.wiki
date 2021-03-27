@@ -1,6 +1,6 @@
 _Work in progress._
 
-## `before()` UI step functions (v1.3.x+)
+## `before()` UI step functions (v1.5.x+)
 
 If you need to do UI setup work before a step, there's a `before` function you may include in any/each of 
 your steps. This function will get invoked before the start/next/previous step is rendered. The function must return a promise. The function is invoked when `start`, `nextStep`, and `previousStep` are triggered. When the promise is rejected, it will not move to the next or previous step. If the promise is resolved then it will move in the direction specified.
