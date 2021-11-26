@@ -43,3 +43,4 @@ There are at the moment 5 callbacks available to you:
 | onNextStep | go to a next step |
 | onSkip | skip the tour |
 | onFinish | end the tour |
+| onStop | stop the tour (press ESC key for example) |
